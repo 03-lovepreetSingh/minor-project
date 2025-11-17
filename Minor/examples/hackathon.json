@@ -1,0 +1,16 @@
+{
+  "title": "ETH India Hackathon",
+  "description": "Build the future of Web3. Join developers, designers, and innovators to create groundbreaking decentralized applications.",
+  "banner": "ipfs://QmSampleBannerImageCID123456789",
+  "registrationEnd": "2026-01-10T00:00:00Z",
+  "submissionEnd": "2026-01-13T00:00:00Z",
+  "judgingEnd": "2026-01-20T00:00:00Z",
+  "prizes": [
+    { "rank": 1, "amountWei": "1000000000000000000000" },
+    { "rank": 2, "amountWei": "500000000000000000000" },
+    { "rank": 3, "amountWei": "250000000000000000000" }
+  ],
+  "tags": ["web3", "defi", "nft", "ethereum"],
+  "contact": "organizer@ethindia.example.com"
+}
+

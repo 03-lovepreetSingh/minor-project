@@ -1,0 +1,26 @@
+{
+  "title": "AI Web3 DAO",
+  "description": "A decentralized autonomous organization powered by AI that enables collective decision-making and resource allocation through smart contracts and machine learning.",
+  "team": [
+    "0xAbc1234567890123456789012345678901234567",
+    "0xCde4567890123456789012345678901234567890"
+  ],
+  "repo": "https://github.com/example/ai-web3-dao",
+  "demo": "https://demo.example.com/ai-dao",
+  "files": [
+    {
+      "name": "presentation.pdf",
+      "uri": "ipfs://QmSamplePresentationCID123456789"
+    },
+    {
+      "name": "screenshot.png",
+      "uri": "ipfs://QmSampleScreenshotCID123456789"
+    },
+    {
+      "name": "project.zip",
+      "uri": "ipfs://QmSampleProjectZipCID123456789"
+    }
+  ],
+  "timestamp": "2026-01-12T12:00:00Z"
+}
+
